@@ -20,6 +20,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   return (
     <html lang="en">
       <head>
+        <link rel="agent" href="https://demo-production-5ebe7a10-ff1a-11f1.cosmic.site/agent.txt" />
         <script src="/dashboard-console-capture.js" />
         <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✍️</text></svg>" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />

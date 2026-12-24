@@ -1,0 +1,23 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "Demo Concierge",
+    "domain": "demo-production-5ebe7a10-ff1a-11f1.cosmic.site"
+  },
+  "agent": {
+    "protocols": [
+      {
+        "type": "conciergeprotocol.org/cap",
+        "endpoint": "https://dapi.cosmicjs.com/cap/v1/ck_7387ec21f1c28349845fc9ca4b664a14",
+        "description": "Answers questions for Demo Concierge"
+      }
+    ]
+  },
+  "extensions": {
+    "conciergeprotocol.org/cap": [
+      {
+        "version": "1"
+      }
+    ]
+  }
+}
